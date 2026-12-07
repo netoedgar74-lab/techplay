@@ -1,0 +1,16 @@
+TECH PLAY (Android) - como gerar o APK sem instalar nada
+
+1. Crie uma conta gratis em github.com e um repositorio novo ("New repository").
+2. Descompacte este zip. No repositorio: "Add file" > "Upload files" e arraste TODO o conteudo
+   da pasta (incluindo a pasta oculta .github). Clique em "Commit changes".
+   Se a pasta .github nao subir: "Add file" > "Create new file", nome
+   .github/workflows/build.yml, e cole o conteudo do arquivo build.yml.
+3. Abra a aba "Actions". O "Build APK" roda sozinho (ou clique em "Run workflow").
+   Leva uns 5 a 10 minutos.
+4. Quando ficar verde, clique na execucao, va em "Artifacts", baixe "TechPlay-apk",
+   extraia o app-debug.apk e passe para o Android.
+5. Instale (o Android pede para permitir "fontes desconhecidas").
+
+Se ficar vermelho: abra a execucao, copie a mensagem do erro e mande para o Claude.
+
+Alternativa: abrir esta pasta no Android Studio e usar Build > Build APK.
